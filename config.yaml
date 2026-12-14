@@ -1,0 +1,11 @@
+workers: 5
+default_timeout: 5s
+
+endpoints:
+  - id: google
+    url: https://google.com
+    interval: 30s
+
+  - id: github
+    url: https://abdulmadzhidov.ru
+    interval: 60s
